@@ -288,15 +288,15 @@ const UNUSED_BADGES = [
   },
   {
     "file": "assets/unused/nonused-044.png",
-    "game": "RetroAchievements game #11883",
-    "console": "Unused badge",
+    "game": "Caveman Ninja",
+    "console": "Arcade",
     "url": "https://retroachievements.org/game/11883",
     "identified": true
   },
   {
     "file": "assets/unused/nonused-045.png",
-    "game": "RetroAchievements game #11883",
-    "console": "Unused badge",
+    "game": "Caveman Ninja",
+    "console": "Arcade",
     "url": "https://retroachievements.org/game/11883",
     "identified": true
   }
