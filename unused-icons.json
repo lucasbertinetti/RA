@@ -306,5 +306,40 @@
     "console": "SNES/Super Famicom",
     "url": "https://retroachievements.org/game/628",
     "identified": true
+  },
+  {
+    "file": "assets/unused/nonused-047.png",
+    "game": "Psycho World",
+    "console": "MSX",
+    "url": "https://retroachievements.org/game/32667",
+    "identified": true
+  },
+  {
+    "file": "assets/unused/nonused-048.png",
+    "game": "Armored Police Metal Jack | Kikou Keisatsu Metal Jack",
+    "console": "SNES/Super Famicom",
+    "url": "https://retroachievements.org/game/632",
+    "identified": true
+  },
+  {
+    "file": "assets/unused/nonused-049.png",
+    "game": "Pocky & Rocky with Becky",
+    "console": "Game Boy Advance",
+    "url": "https://retroachievements.org/game/6087",
+    "identified": true
+  },
+  {
+    "file": "assets/unused/nonused-050.png",
+    "game": "Panorama Cotton",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/4382",
+    "identified": true
+  },
+  {
+    "file": "assets/unused/nonused-051.png",
+    "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+    "console": "SNES/Super Famicom",
+    "url": "https://retroachievements.org/game/350",
+    "identified": true
   }
 ]

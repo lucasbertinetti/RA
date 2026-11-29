@@ -1480,5 +1480,85 @@
     "id": 114,
     "col": 9,
     "row": 8
+  },
+  {
+    "file": "assets/icon-115.png",
+    "game": "Psycho World",
+    "console": "MSX",
+    "url": "https://retroachievements.org/game/32667",
+    "identified": true,
+    "id": 115
+  },
+  {
+    "file": "assets/icon-116.png",
+    "game": "Hook",
+    "console": "NES/Famicom",
+    "url": "https://retroachievements.org/game/1738",
+    "identified": true,
+    "id": 116
+  },
+  {
+    "file": "assets/icon-117.png",
+    "game": "Alien Soldier",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/480",
+    "identified": true,
+    "id": 117
+  },
+  {
+    "file": "assets/icon-118.png",
+    "game": "Panorama Cotton",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/4382",
+    "identified": true,
+    "id": 118
+  },
+  {
+    "file": "assets/icon-119.png",
+    "game": "Cotton: Fantastic Night Dreams",
+    "console": "Neo Geo Pocket",
+    "url": "https://retroachievements.org/game/11692",
+    "identified": true,
+    "id": 119
+  },
+  {
+    "file": "assets/icon-120.png",
+    "game": "Cotton: Fantastic Night Dreams",
+    "console": "PC Engine CD/TurboGrafx-CD",
+    "url": "https://retroachievements.org/game/9174",
+    "identified": true,
+    "id": 120
+  },
+  {
+    "file": "assets/icon-121.png",
+    "game": "Cotton 100%: Märchen Adventure",
+    "console": "SNES/Super Famicom",
+    "url": "https://retroachievements.org/game/9576",
+    "identified": true,
+    "id": 121
+  },
+  {
+    "file": "assets/icon-122.png",
+    "game": "Cotton: Fantastic Night Dreams",
+    "console": "Arcade",
+    "url": "https://retroachievements.org/game/11870",
+    "identified": true,
+    "id": 122
+  },
+  {
+    "file": "assets/icon-123.png",
+    "game": "Front Mission: Gun Hazard",
+    "console": "SNES/Super Famicom",
+    "url": "https://retroachievements.org/game/1408",
+    "identified": true,
+    "id": 123
+  },
+  {
+    "file": "assets/icon-124.png",
+    "game": "Double Dragon 3: The Arcade Game",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/157",
+    "identified": true,
+    "id": 124
   }
 ]
