@@ -1,6 +1,6 @@
 # berti × RetroAchievements — personal games catalog
 
-Static GitHub Pages website with three tabs: **Mastery Icons**, **Beaten Games List**, and **Beaten Games Wall** (placeholder). The previous site sections are archived under [`legacy/`](legacy/).
+Static GitHub Pages website with two tabs: **Mastery Icons** (Badge Gallery) and **Beaten Games List**. The previous site sections are archived under [`legacy/`](legacy/).
 
 ## Manual updates only
 
@@ -8,7 +8,7 @@ Static GitHub Pages website with three tabs: **Mastery Icons**, **Beaten Games L
 
 Edit [`games-log.json`](games-log.json) yourself and commit/push it to GitHub. **Beaten Games List** reads this same JSON in the browser when the page is opened or reloaded, sorts by `beatenDate` from newest to oldest, and recalculates numbering. Missing dates are listed last. Thus changing dates or other fields requires no HTML edits, but you do need to publish the JSON change and reload the page. The website does not make write requests or update the source JSON.
 
-The Mastery Icons gallery reads the committed local [`icons.json`](icons.json); its icons and imagery are also edited manually. The **Beaten Games Wall** is reserved for future changes.
+The Mastery Icons gallery reads the committed local [`icons.json`](icons.json); and [`unused-icons.json`](unused-icons.json) for the Unused Badges section; both datasets and their imagery are edited manually. The **Beaten Games Wall** is disabled and archived in [`legacy/`](legacy/).
 
 ## JSON catalog
 
