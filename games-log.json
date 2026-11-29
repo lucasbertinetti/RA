@@ -5841,5 +5841,28 @@
       "metadataChecked": true,
       "gametype": "retail"
     },
+    {
+      "id": 6087,
+      "name": "Contra III: The Alien Wars",
+      "console": "SNES/Super Famicom",
+      "platform": "RA",
+      "developer": "Konami",
+      "publisher": "Konami",
+      "genre": "Shoot 'em Up",
+      "releaseDate": "1992",
+      "releaseRegion": null,
+      "releaseDateGranularity": null,
+      "franchise": "Contra",
+      "badge_url": "https://media.retroachievements.org/Images/110814.png",
+      "timeToBeat": "01h 44m",
+      "beatenCondition": null,
+      "beatenDate": "2026-11-28",
+      "masteryDate": null,
+      "beaten": true,
+      "mastered": false,
+      "awardKind": "beaten-hardcore",
+      "metadataChecked": true,
+      "gametype": "retail"
+    }
   ]
 }
