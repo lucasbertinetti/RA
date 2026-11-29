@@ -306,12 +306,5 @@
     "console": "SNES/Super Famicom",
     "url": "https://retroachievements.org/game/628",
     "identified": true
-  },
-  {
-    "file": "assets/unused/nonused-047.png",
-    "game": "Psycho World",
-    "console": "MSX",
-    "url": "https://retroachievements.org/game/32667",
-    "identified": true
   }
 ]
