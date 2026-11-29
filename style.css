@@ -1501,7 +1501,7 @@ main { padding-bottom: 36px; }
 }
 
 /* Beaten games log */
-.beaten-log-table{min-width:1370px}
+.beaten-log-table{min-width:1650px}
 .beaten-log-table td{max-width:270px}
 
 /* Clickable, keyboard-accessible sorting in Beaten Games List */

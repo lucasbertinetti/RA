@@ -68,7 +68,7 @@ function render() {
     a.target = '_blank'; a.rel='noopener noreferrer';
     a.textContent = game.name || `Game ${game.id}`;
     title.append(a);
-    for (const field of ['console','genre','developer','publisher','timeToBeat']) cell(tr,game[field]);
+    for (const field of ['Serie','Subserie','console','genre','developer','publisher','timeToBeat']) cell(tr,game[field]);
     cell(tr,formatDate(game.beatenDate),'game-date-cell');
     fragment.append(tr);
   });
@@ -95,13 +95,13 @@ async function load() {
     const response = await fetch('games-log.json', {cache:'no-store'});
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-    games = (data.games || []).filter(g => g.beaten || g.mastered).map((g,i) => ({...g,_originalNumber:i}));
+    games = (data.games || []).map((g,i) => ({...g,_originalNumber:i}));
     render();
     count.textContent = `${games.length} games beaten`;
     const missing = games.filter(g => !g.beatenDate).length;
-    notice.textContent = `${missing} games have no verified beaten date. Missing values appear last when sorting. Mastery dates are never used as substitutes. Data: RetroAchievements / games-log.json.`;
+    notice.textContent = `${missing} games have no verified beaten date. Missing values appear last when sorting. Data: RetroAchievements / games-log.json.`;
   } catch(err) {
-    tbody.replaceChildren();const tr=document.createElement('tr');cell(tr,`Could not load games-log.json: ${err.message}`).colSpan=8;tbody.append(tr);count.textContent='Unavailable';
+    tbody.replaceChildren();const tr=document.createElement('tr');cell(tr,`Could not load games-log.json: ${err.message}`).colSpan=10;tbody.append(tr);count.textContent='Unavailable';
   }
 }
 load();
