@@ -1511,3 +1511,52 @@ main { padding-bottom: 36px; }
 .beaten-log-table .sort-arrow{font-size:.8em;min-width:1em;opacity:.7}
 .beaten-log-table th[aria-sort]:not([aria-sort="none"]) .sort-arrow{opacity:1}
 
+
+
+/* RetroAchievements Light — active pages only; legacy layouts are unchanged. */
+body.gallery-light, body.games-light {
+  color-scheme: light;
+  --bg: #F4F5F7;
+  --text: #24262B;
+  --muted: #707783;
+  background: var(--bg);
+  color: var(--text);
+}
+:is(.gallery-light,.games-light) .site-nav { background: #24262B; color: #FFFFFF; }
+:is(.gallery-light,.games-light) .nav-brand span { color: #C6C8CC; }
+:is(.gallery-light,.games-light) .count { color: #6C5312; background: #FAE9A9; border-color: #E5C65B; }
+.gallery-light .category-title { color: #24262B; }
+.gallery-light .wall { border-color: #3F4146; } /* original RA background and artwork unchanged */
+.gallery-light .icon-dialog { color-scheme: dark; color: #E8E8E8; }
+.gallery-light .close { color: #E8E8E8; }
+.games-light .games-table-wrap {
+  background: #FFFFFF;
+  border-color: #C8CDD4;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(36,38,43,.07);
+  max-height: 75vh;
+  overflow: auto;
+}
+.games-light .beaten-log-table { border-collapse: separate; border-spacing: 0; }
+.games-light .beaten-log-table th {
+  position: sticky; top: 0; z-index: 2;
+  background: #292C33; color: #FFFFFF; border-bottom: 1px solid #C8CDD4;
+  height: 34px; padding: 3px 10px;
+}
+.games-light .beaten-log-table td {
+  height: 30px; padding: 4px 10px;
+  color: #24262B; border-bottom: 1px solid #C8CDD4;
+  border-right: 1px solid #E2E5E9;
+  background: #FFFFFF;
+}
+.games-light .beaten-log-table tr:nth-child(even) td { background: #F0F2F5; }
+.games-light .beaten-log-table tbody tr:hover td { background: #E4E8EE; }
+.games-light .beaten-log-table td.game-number { color: #666D77 !important; }
+.games-light .beaten-log-table td.game-title-cell { color: #24262B !important; }
+.games-light .game-title-cell a:hover { color: #2053A0; }
+.games-light .beaten-log-table td.palette-cell {
+  background: var(--cell-bg, #68717D); color: var(--cell-fg, #FFFFFF);
+  font-weight: 600; text-align: center;
+}
+.games-light .beaten-log-table tbody tr:hover td.palette-cell { background: var(--cell-bg, #68717D); }
+.games-light .games-source-note { color: #707783; }
