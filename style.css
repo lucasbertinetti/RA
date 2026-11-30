@@ -1549,8 +1549,8 @@ body.gallery-light, body.games-light {
   border-right: 1px solid #E2E5E9;
   background: #FFFFFF;
 }
-.games-light .beaten-log-table tr:nth-child(even) td { background: #F0F2F5; }
-.games-light .beaten-log-table tbody tr:hover td { background: #E4E8EE; }
+.games-light .beaten-log-table tr:nth-child(even) td:not(.palette-cell) { background: #F0F2F5; }
+.games-light .beaten-log-table tbody tr:hover td:not(.palette-cell) { background: #E4E8EE; }
 .games-light .beaten-log-table td.game-number { color: #666D77 !important; }
 .games-light .beaten-log-table td.game-title-cell { color: #24262B !important; }
 .games-light .game-title-cell a:hover { color: #2053A0; }
