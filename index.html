@@ -10,9 +10,20 @@
     content="A gallery of RetroAchievements mastery icons created by berti"
   />
 
-  <link rel="stylesheet" href="style.css?v=16-light" />
+  <link rel="stylesheet" href="style.css?v=17-gallery-dark" />
+  <style>
+    /* Restore the original gallery text palette and use RA gray throughout. */
+    body.gallery-dark {
+      --bg: #25272B;
+      background: var(--bg);
+    }
+    .gallery-dark .site-nav,
+    .gallery-dark .wall {
+      background: #25272B;
+    }
+  </style>
 </head>
-<body class="gallery-light">
+<body class="gallery-dark">
   <nav class="site-nav" aria-label="Main navigation">
     <div class="site-nav-inner">
       <a class="nav-brand" href="index.html">berti <span>× RetroAchievements</span></a>
