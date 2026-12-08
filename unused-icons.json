@@ -341,5 +341,19 @@
     "console": "SNES/Super Famicom",
     "url": "https://retroachievements.org/game/350",
     "identified": true
+  },
+  {
+    "file": "assets/unused/unused-52.png",
+    "game": "Truxton",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/240",
+    "identified": true
+  },
+  {
+    "file": "assets/unused/unused-53.png",
+    "game": "Miracle Warriors: Seal of the Dark Lord",
+    "console": "Master System",
+    "url": "https://retroachievements.org/game/12843",
+    "identified": true
   }
 ]

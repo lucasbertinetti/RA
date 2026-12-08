@@ -1560,5 +1560,77 @@
     "url": "https://retroachievements.org/game/157",
     "identified": true,
     "id": 124
+  },
+  {
+    "file": "assets/icon-125.png",
+    "game": "Thunder Force II",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/402",
+    "identified": true,
+    "id": 125
+  },
+  {
+    "file": "assets/icon-126.png",
+    "game": "Thunder Force III",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/2166",
+    "identified": true,
+    "id": 126
+  },
+  {
+    "file": "assets/icon-127.png",
+    "game": "Thunder Force IV",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/293",
+    "identified": true,
+    "id": 127
+  },
+  {
+    "file": "assets/icon-128.png",
+    "game": "Curse",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/5356",
+    "identified": true,
+    "id": 128
+  },
+  {
+    "file": "assets/icon-129.png",
+    "game": "Raiden",
+    "console": "PC Engine/TurboGrafx-16",
+    "url": "https://retroachievements.org/game/2320",
+    "identified": true,
+    "id": 129
+  },
+  {
+    "file": "assets/icon-130.png",
+    "game": "Arrow Flash",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/226",
+    "identified": true,
+    "id": 130
+  },
+  {
+    "file": "assets/icon-131.png",
+    "game": "Gate of Thunder",
+    "console": "PC Engine CD/TurboGrafx-CD",
+    "url": "https://retroachievements.org/game/8866",
+    "identified": true,
+    "id": 131
+  },
+  {
+    "file": "assets/icon-132.png",
+    "game": "Light Crusader",
+    "console": "Genesis/Mega Drive",
+    "url": "https://retroachievements.org/game/207",
+    "identified": true,
+    "id": 132
+  },
+  {
+    "file": "assets/icon-133.png",
+    "game": "Devil's Crush: Naxat Pinball",
+    "console": "PC Engine/TurboGrafx-16",
+    "url": "https://retroachievements.org/game/2291",
+    "identified": true,
+    "id": 133
   }
 ]
